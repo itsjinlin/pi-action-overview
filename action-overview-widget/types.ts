@@ -22,3 +22,14 @@ export interface TurnOverviewState {
 	completed: boolean;
 	tools: ToolOverviewItem[];
 }
+
+export interface ActionOverviewRenderState {
+	history: TurnOverviewState[];
+	currentTurn?: TurnOverviewState;
+}
+
+export interface ActionOverviewMessageDetails {
+	messageId: string;
+	render: ActionOverviewRenderState;
+	version: number;
+}

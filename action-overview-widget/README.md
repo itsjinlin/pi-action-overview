@@ -87,6 +87,14 @@ For project settings instead of global settings, use:
 pi install -l ./action-overview-widget
 ```
 
+## Current status
+
+> **Handoff note (2026-04-19):** work is in progress to move this overview from an above-editor widget into the assistant output/transcript area via a custom message renderer. The current implementation is **not finalized yet**. See:
+>
+> - `action-overview-widget/HANDOFF-output-area-overview.md`
+>
+> for the latest technical investigation, known issues, partial code status, and recommended continuation plan.
+
 ## Compatibility
 
 This extension targets recent pi versions using the current session lifecycle:
